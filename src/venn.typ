@@ -187,11 +187,11 @@
     on-layer(args.c-layer,
       boolean(c, { a; b }, op: "difference", name: "c", fill: args.c-fill, stroke: args.c-stroke))
     on-layer(args.ab-layer,
-      boolean({ a; b }, c, op: "difference", name: "ab", fill: args.ab-fill, stroke: args.ab-stroke))
+      boolean(boolean(a, b, op: "intersection"), c, op: "difference", name: "ab", fill: args.ab-fill, stroke: args.ab-stroke))
     on-layer(args.bc-layer,
-      boolean({ b; c }, a, op: "difference", name: "bc", fill: args.bc-fill, stroke: args.bc-stroke))
+      boolean(boolean(b, c, op: "intersection"), a, op: "difference", name: "bc", fill: args.bc-fill, stroke: args.bc-stroke))
     on-layer(args.ac-layer,
-      boolean({ a; c }, b, op: "difference", name: "ac", fill: args.ac-fill, stroke: args.ac-stroke))
+      boolean(boolean(a, c, op: "intersection"), b, op: "difference", name: "ac", fill: args.ac-fill, stroke: args.ac-stroke))
     on-layer(args.abc-layer,
       boolean(boolean(a, b, op: "intersection"), c, op: "intersection", name: "abc", fill: args.abc-fill, stroke: args.abc-stroke))
     on-layer(args.not-abc-layer,
