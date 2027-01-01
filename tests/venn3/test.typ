@@ -56,3 +56,7 @@
 #test-case({
   venn3(a-radius: 1, b-radius: 1.25cm, c-distance: 0.5, abc-fill: red)
 })
+
+#test-case({
+  venn3(fill: none, ab-fill: red, bc-fill: green, ac-fill: blue)
+})
